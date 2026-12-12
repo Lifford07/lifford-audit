@@ -1,0 +1,19 @@
+{
+  "name": "lifford-audit",
+  "version": "1.0.0",
+  "description": "Unified AI Agent Audit & Governance Middleware with Redis Lua atomic rate limits, mandate replay/scope protection, execution fidelity drift detection, PII/secret scanning, and SHA-256 hash-chained JSONL logs.",
+  "type": "module",
+  "main": "src/liffordAudit.js",
+  "scripts": {
+    "test": "node tests/stressTest.js"
+  },
+  "keywords": [
+    "ai-security",
+    "ai-governance",
+    "redis-lua",
+    "audit-log",
+    "compliance",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
